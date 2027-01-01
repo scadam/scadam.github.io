@@ -40,8 +40,6 @@ Each has its own repository and its own page:
 | [Reimagination Studio](https://scott-adams.ai/reimagination-studio/) | [scadam/reimagination-studio](https://github.com/scadam/reimagination-studio) |
 | [Copilot Connector Studio](https://scott-adams.ai/connector-studio/) | [scadam/connector-studio](https://github.com/scadam/connector-studio) |
 
-The number of skills in the Scenario Library is written in `index.html`. Change it there when the library grows.
-
 ## Preview
 
 ```powershell
