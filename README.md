@@ -1,6 +1,6 @@
 # scott-adams.ai
 
-The front page of [scott-adams.ai](https://scott-adams.ai/). It introduces four open-source tools, lists three more repositories and links to recent posts and articles.
+The front page of [scott-adams.ai](https://scott-adams.ai/). It introduces five open-source projects, lists two more repositories and links to recent posts and articles.
 
 It is one HTML page and one stylesheet. There is no build step and no JavaScript, and nothing is loaded from any other site.
 
@@ -29,9 +29,9 @@ Open `index.html` and find `Posts and articles`. Copy one `<li>` to the top of t
 
 The first two entries are shown large, with their picture and sentence. The third and all after it become one line each, so older entries need no changes. The picture is optional. If there is one, make it 16 by 9 and about 940 pixels wide.
 
-## The four tools
+## The five projects
 
-Each has its own repository and its own page:
+Four have a page of their own. The fifth, Group Functions Autopilot, goes straight to its repository, and https://scott-adams.ai/#agents opens the front page at that point.
 
 | Page | Repository |
 | --- | --- |
@@ -39,6 +39,7 @@ Each has its own repository and its own page:
 | [Cowork Content Designer](https://scott-adams.ai/cowork-content-designer/) | [scadam/cowork-content-designer](https://github.com/scadam/cowork-content-designer) |
 | [Reimagination Studio](https://scott-adams.ai/reimagination-studio/) | [scadam/reimagination-studio](https://github.com/scadam/reimagination-studio) |
 | [Copilot Connector Studio](https://scott-adams.ai/connector-studio/) | [scadam/connector-studio](https://github.com/scadam/connector-studio) |
+| [Group Functions Autopilot](https://scott-adams.ai/#agents) | [scadam/ess-mcp](https://github.com/scadam/ess-mcp) |
 
 ## Preview
 
@@ -46,7 +47,7 @@ Each has its own repository and its own page:
 node .vscode/preview-server.cjs
 ```
 
-Then open http://127.0.0.1:4173. The links to the four tools work only on the live site.
+Then open http://127.0.0.1:4173. The links to the four pages work only on the live site.
 
 ## Publish
 

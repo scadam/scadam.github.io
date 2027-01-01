@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scott Adams | Autopilot and Copilot Code at Microsoft</title>
-<meta name="description" content="Scott Adams, Global Solution Sales Lead for Autopilot and Copilot Code at Microsoft. Open-source tools for Copilot and Cowork, with recent posts and articles.">
+<meta name="description" content="Scott Adams, Global Solution Sales Lead for Autopilot and Copilot Code at Microsoft. Open-source tools and agents for Copilot, Cowork and Teams, with recent posts and articles.">
 <meta name="author" content="Scott Adams">
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://scott-adams.ai/">
 <meta property="og:title" content="Scott Adams | Autopilot and Copilot Code at Microsoft">
-<meta property="og:description" content="Open-source tools for Copilot and Cowork, with recent posts and articles.">
+<meta property="og:description" content="Open-source tools and agents for Copilot, Cowork and Teams, with recent posts and articles.">
 <meta property="og:image" content="https://scott-adams.ai/assets/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -44,6 +44,7 @@
   <a class="name" href="/">Scott Adams</a>
   <nav aria-label="Main">
     <a href="#tools">Tools</a>
+    <a href="#agents">Agents</a>
     <a href="#posts">Posts and articles</a>
     <a href="https://github.com/scadam">GitHub</a>
     <a class="pill" href="https://www.linkedin.com/in/adamsscott/">LinkedIn</a>
@@ -54,7 +55,7 @@
   <section class="intro wrap">
     <div>
       <h1>I lead global solution sales for Autopilot and Copilot Code at Microsoft. <span>I also build things.</span></h1>
-      <p class="lead">These are the four I would show you first. They are all open source, so please take them apart and make them your own.</p>
+      <p class="lead">These are the five I would show you first. They are all open source, so please take them apart and make them your own.</p>
     </div>
     <figure>
       <img src="assets/img/scott-adams.webp" width="720" height="720" alt="Scott Adams" fetchpriority="high">
@@ -75,7 +76,7 @@
         <li><a href="https://www.microsoft.com/en-us/copilot/features/cowork-scenario-library/">See it on microsoft.com</a></li>
         <li><a href="https://github.com/scadam/cowork-scenario-library">GitHub</a></li>
       </ul>
-      <div class="pic"><img src="assets/img/library.webp" width="1240" height="458" alt="The finished work from all 77 skills, side by side: workbooks, briefs and reports"></div>
+      <div class="pic"><img src="assets/img/library.webp" width="1400" height="1416" alt="The library’s home page on microsoft.com. It asks how people are using Copilot Cowork, and lists the scenarios by industry"></div>
     </article>
 
     <article class="pane designer">
@@ -108,15 +109,37 @@
       </ul>
       <div class="pic"><img src="assets/img/connector-studio.webp" width="1400" height="1010" loading="lazy" alt="A table that compares the five ways, from a direct connection to a private gateway, by what each lets you see and stop"></div>
     </article>
+
+    <article class="pane agents" id="agents">
+      <div>
+        <h2><a href="https://github.com/scadam/ess-mcp">Group Functions Autopilot</a></h2>
+        <p>Agents for IT, HR, supply chain and compliance. Each has its own identity in Microsoft 365 and talks to people in Teams. Between them, they work cases in ServiceNow, Workday, Coupa and Salesforce.</p>
+        <p>Invite the Compliance Agent to a meeting and it joins under its own name. It listens, checks your own guidance and, when somebody proposes something that the guidance rules out, says so out loud.</p>
+        <p>All of it is in ess-mcp, a very large repository that you can also use in parts: seven MCP servers, an agent for Copilot and five Cowork plugins.</p>
+        <ul>
+          <li><a href="https://github.com/scadam/ess-mcp/blob/main/demo_agent/docs/COMPLIANCE_LIVE_DEMO.md">How it joins a meeting</a></li>
+          <li><a href="https://github.com/scadam/ess-mcp/blob/main/docs/demo-agent.md">What the agents do</a></li>
+          <li><a href="https://github.com/scadam/ess-mcp">GitHub</a></li>
+        </ul>
+      </div>
+      <figure class="meeting">
+        <div class="people" aria-hidden="true">
+          <span><i>AW</i>Aisha West</span>
+          <span><i>AK</i>Aadi Kapoor</span>
+          <span class="speaking"><i><b></b><b></b><b></b><b></b><b></b></i>Compliance Agent</span>
+        </div>
+        <dl>
+          <div><dt>Aisha West</dt><dd>Before Kestrel is announced, let’s quietly sound out a couple of our biggest investors. Just informal calls, nothing written down.</dd></div>
+          <div><dt>Compliance Agent</dt><dd>Please hold those calls for now. Our guidance says that sounding out investors needs approval first. I have put the link in the meeting chat.</dd></div>
+        </dl>
+        <figcaption>An illustration based on the demo in the repository. The people and the deal are made up.</figcaption>
+      </figure>
+    </article>
   </section>
 
   <section class="more wrap" aria-labelledby="more-title">
-    <h2 id="more-title">Three more on GitHub</h2>
+    <h2 id="more-title">Two more on GitHub</h2>
     <ul>
-      <li>
-        <h3><a href="https://github.com/scadam/ess-mcp">Employee self-service</a></h3>
-        <p>Workday, ServiceNow, Salesforce, Jira, SAP and Coupa, with a Copilot agent and five Cowork plugins on top.</p>
-      </li>
       <li>
         <h3><a href="https://github.com/scadam/L2Q">Lead to quote</a></h3>
         <p>Salesforce in Copilot for the quick questions, and in Cowork for the longer work.</p>
