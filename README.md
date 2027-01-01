@@ -29,6 +29,10 @@ Open `index.html` and find `Posts and articles`. Copy one `<li>` to the top of t
 
 The first two entries are shown large, with their picture and sentence. The third and all after it become one line each, so older entries need no changes. The picture is optional. If there is one, make it 16 by 9 and about 940 pixels wide.
 
+## Pictures for phones
+
+Four of the panes have a second picture with `-phone` in its name. It is a closer crop, because a whole screen is too small to read on a phone. When you replace one of these pictures, replace both.
+
 ## The five projects
 
 Four have a page of their own. The fifth, Group Functions Autopilot, goes straight to its repository, and https://scott-adams.ai/#agents opens the front page at that point.
